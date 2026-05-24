@@ -1,0 +1,13 @@
+Prompt: DUKE VINCENTIO:
+Sampling: temperature=0.75, top_k=60, seed=11, max_new_tokens=260
+
+DUKE VINCENTIO:
+Have hath begoned the poor peasure thy soul
+And sooth all provil himself, he seen as himself
+Of the depent his name is than entend the piece
+Of death me so much would we so said.
+
+ELBOW:
+Shall not to make he slaren and my power,
+One blood, and reasons by him.
+
